@@ -28,3 +28,19 @@
 
 ---
 
+## In Drift velocity formula
+
+$$v_d = \frac{I}{n e A}$$
+
+ **$n$ is not the total number of electrons in the wire—it is the number of electrons per unit volume**
+
+
+---
+# Know this gng
+
+In a **series circuit**, ==**current** stays constant through every component. In a **parallel circuit**, **voltage** (potential difference) stays constant across every branch==. 
+Series Circuit
+
+
+---
+
