@@ -14,3 +14,17 @@
 
 ---
 
+# Kirchoff's master table 
+
+| Component | Direction of traversal | Sign    |
+| --------- | ---------------------- | ------- |
+| Battery   | − to +                 | \(+E\)  |
+| Battery   | + to −                 | \(-E\)  |
+| Resistor  | Along current          | \(-IR\) |
+| Resistor  | Against current        | \(+IR\) |
+
+> Sign of Battery crossing depends on Loop direction, yes. ( Loop > current ) when sign of E
+
+
+---
+
