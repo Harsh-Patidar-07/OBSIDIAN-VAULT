@@ -93,3 +93,28 @@ $$
 
 ---
 
+## Important
+
+A moving charge with velocity ( v ) acts as a tiny current element moving.
+
+A moving point charge acts like a tiny current element ($I\,d\vec{l} \leftrightarrow q\vec{v}$). Just like a current element, it produces no magnetic field directly ahead or behind its line of motion ($\theta = 0^\circ$ or $180^\circ$), and maximum magnetic field perpendicular to its velocity ($\theta = 90^\circ$).
+
+**Standard Formula:**
+
+Biot-Savart Law for a moving point charge:
+
+$$B = \frac{\mu_0}{4\pi} \frac{qv\sin\theta}{r^2}$$
+basically : 
+
+I = q * v
+
+
+---
+
+## Always remeber
+
+**Electron** electric field ke opposite jata he, aur Magnetic force bhi uspe opposite lagti hai , cause F = q * V * B * sin theta
+
+
+---
+
