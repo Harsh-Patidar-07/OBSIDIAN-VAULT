@@ -118,3 +118,21 @@ I = q * v
 
 ---
 
+# Charge important path concept
+
+Look at the angle between $\vec{u}$ and $\vec{B}$:
+
+- If $\vec{u}$ is parallel to $\vec{B}$ ($\theta = 0^\circ$ or $180^\circ$), the path is a **straight line**.
+    
+- If $\vec{u}$ is perpendicular to $\vec{B}$ ($\theta = 90^\circ$), the path is a **circle**.
+    
+- If $\vec{u}$ has _both_ a non-zero component parallel to $\vec{B}$ ($u_\parallel \neq 0$) and a non-zero component perpendicular to $\vec{B}$ ($u_\perp \neq 0$), the particle moves forward along $\vec{B}$ while circling around it—tracing a **helix**.
+    
+
+**Standard Formula:**
+
+$$\vec{u} = \vec{u}_\parallel + \vec{u}_\perp$$
+
+
+---
+
