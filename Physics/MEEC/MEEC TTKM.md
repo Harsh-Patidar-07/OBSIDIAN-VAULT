@@ -136,3 +136,10 @@ $$\vec{u} = \vec{u}_\parallel + \vec{u}_\perp$$
 
 ---
 
+# Important about field due to unknown length wire
+
+> Field near ends = 1/2 of field near center
+
+
+---
+
