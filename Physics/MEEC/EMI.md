@@ -17,3 +17,10 @@
 
 ---
 
+## EMF produced by a rotating solid disc in constant magnetic field
+
+$$\mathcal{E} = \frac{1}{2} B \omega R^2$$
+
+
+---
+
