@@ -49,3 +49,43 @@ _(Note: If a question throws all three together in an **LCR** circuit, just put 
 
 ---
 
+# Series & Parallel LCR circuit
+
+![[Pasted image 20261206124846.png]]
+
+You do **not** need to memorize words like _Admittance ($Y$)_, _Conductance ($G$)_, or _Susceptance ($S$)_. Every single parallel AC problem can be solved in three lines using **basic Ohm’s Law and Pythagoras**, the exact same way you solve series circuits.
+
+### 1. First Principles: Swap "Current" and "Voltage"
+
+Compare the two columns on your page—they are exact mirror images built on one trivial circuit rule:
+
+- **Series LCR:** Components are in a single line, so **Current ($I$) is the same** everywhere. You measure all voltages relative to $I$ and add them with Pythagoras:
+    
+    $$V = \sqrt{V_R^2 + (V_L - V_C)^2}$$
+    
+- **Parallel LCR:** Every branch is connected directly across the same source, so **Voltage ($V$) is the same** across $R$, $L$, and $C$.
+    
+
+Because $V$ is the same across every branch, you find the current in each branch separately using plain Ohm's Law:
+
+$$I_R = \frac{V}{R}, \qquad I_L = \frac{V}{X_L}, \qquad I_C = \frac{V}{X_C}$$
+
+Now look at how each branch current lines up relative to the shared voltage $V$:
+
+- **$I_R$** is **in phase** with $V$ ($0^\circ$).
+    
+- **$I_C$** **leads** $V$ by $90^\circ$ (remember: in a capacitor, current leads voltage).
+    
+- **$I_L$** **lags** $V$ by $90^\circ$ (in an inductor, voltage leads current, which means current lags voltage).
+    
+
+Since $I_C$ ($+90^\circ$) and $I_L$ ($-90^\circ$) are $180^\circ$ opposite to each other, they directly subtract, and the net current drawn from the battery is just Pythagoras:
+
+$$I = \sqrt{I_R^2 + (I_L - I_C)^2}$$
+
+And if a question ever asks for total impedance $Z$ of a parallel circuit, don't touch the $Y, G, S$ formulas—just divide voltage by total current:
+
+$$Z = \frac{V}{I}$$
+
+---
+
