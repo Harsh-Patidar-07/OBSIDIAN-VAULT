@@ -6,4 +6,5 @@
 - [ ] Collisions and COM
 - [ ] Rotational Motion
 - [ ] Potentiometer ( Current Electricity )
+- [ ] RL-DC circuit : EMI
 - [ ] 

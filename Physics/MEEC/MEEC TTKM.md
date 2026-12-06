@@ -143,3 +143,4 @@ $$\vec{u} = \vec{u}_\parallel + \vec{u}_\perp$$
 
 ---
 
+![[Pasted image 20261206124051.png]]
