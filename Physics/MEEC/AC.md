@@ -89,3 +89,115 @@ $$Z = \frac{V}{I}$$
 
 ---
 
+> AC voltmeters and ammeters **always** display **RMS** values, never peak values.
+
+
+---
+
+
+# Keep in mind in such questions
+![[Pasted image 20261207214150.png]]
+
+Total resistance = 8 + 2, yes, we can club them, Xl and Xc are different.
+
+
+---
+
+### the **Quality Factor ($Q$)** is the **voltage magnification factor** at resonance:
+
+$$Q = \frac{\text{Voltage across } L \text{ (or } C\text{)}}{\text{Applied Source Voltage}} $$
+
+### All Three Equivalent Standard Forms of $Q$
+
+Depending on what variables a BITSAT question gives you, you can rewrite $\frac{\omega_0 L}{R}$ using $X_L = X_C$ ($\omega_0 L = \frac{1}{\omega_0 C}$) and $\omega_0 = \frac{1}{\sqrt{LC}}$:
+
+1. **In terms of $L$:** $\quad Q = \frac{\omega_0 L}{R}$
+    
+2. **In terms of $C$:** $\quad Q = \frac{1}{\omega_0 C R}$
+    
+3. **In terms of $R, L, C$ only:** $\quad Q = \frac{1}{R}\sqrt{\frac{L}{C}}$
+
+---
+
+# I guess this is important as well, it is
+
+### 1. Why Currents Become Perpendicular Vectors (First Principles)
+
+In a parallel circuit, every branch gets the **exact same voltage wave**: $V(t) = V_0 \sin(\omega t)$. Because each component reacts differently to that changing voltage, their currents peak at different times:
+
+- **Resistor current ($I_R$):** Peaks **with** voltage $\rightarrow \sin(\omega t)$ _(Horizontal axis, $0^\circ$)_
+    
+- **Capacitor current ($I_C$):** Peaks **$90^\circ$ before** voltage $\rightarrow \cos(\omega t)$ _(Upward, $+90^\circ$)_
+    
+- **Inductor current ($I_L$):** Peaks **$90^\circ$ after** voltage $\rightarrow -\cos(\omega t)$ _(Downward, $-90^\circ$)_
+    
+
+### 2. The 2-Step Recipe to Get Net Current ($I_{\text{net}}$)
+
+1. **Collapse the vertical axis first ($I_C$ vs. $I_L$):**
+    
+    Because $\cos(\omega t)$ and $-\cos(\omega t)$ are $180^\circ$ opposite at every single millisecond, one pushes current in while the other pulls current out. They cancel directly by plain subtraction:
+    
+    $$I_{\text{vertical}} = \vert{}I_C - I_L\vert{}$$
+    
+2. **Use Pythagoras with the horizontal axis ($I_R$):**
+    
+    You are now left with just two waves: $I_R \sin(\omega t)$ and $I_{\text{vertical}} \cos(\omega t)$. Because $\sin$ and $\cos$ are $90^\circ$ apart, their combined peak amplitude is simply the hypotenuse of a right triangle:
+    
+    $$I_{\text{net}} = \sqrt{I_R^2 + (I_C - I_L)^2}$$
+    
+
+_(Note: This works identically whether you plug in **peak** values $I_0$ or **RMS** values $I_{\text{rms}}$—just don't mix the two.)_
+
+
+---
+
+# Very imporant stuff
+
+
+In any question, like this : ![[Pasted image 20261207215708.png]]
+
+### Step 1: Write the Total Instantaneous Current
+
+At any instant $t$, the total current in the wire is the algebraic sum of both currents:
+
+$$I(t) = 5 + 10 \sin \omega t$$
+
+_(Because this is a shifted wave rather than a pure sine wave, we apply the first-principles **Square $\rightarrow$ Mean $\rightarrow$ Root** method.)_
+
+### Step 2: Square the Current ($I^2$)
+
+Heat generated in a resistor depends on $I^2$, so expand $(a + b)^2$:
+
+$$I^2(t) = (5 + 10 \sin \omega t)^2 = 25 + 100 \sin \omega t + 100 \sin^2 \omega t$$
+
+### Step 3: Take the Mean (Average) Over One Full Cycle
+
+Evaluate the time-average of each term separately over one complete period $T$:
+
+- **Constant term ($25$):** The average of a constant is just itself $\rightarrow 25$.
+    
+- **Linear sine term ($100 \sin \omega t$):** Positive and negative half-cycles cancel completely $\rightarrow 0$.
+    
+- **Squared sine term ($100 \sin^2 \omega t$):** Over a full cycle, $\langle \sin^2 \omega t \rangle = \frac{1}{2}$, so $100 \times \frac{1}{2} = 50$.
+    
+
+Add the averaged terms together:
+
+$$\langle I^2 \rangle = 25 + 0 + 50 = 75\text{ A}^2$$
+
+### Step 4: Take the Square Root
+
+Take the root of the mean-square value to return to Amperes:
+
+$$I_{\text{rms}} = \sqrt{75} = \sqrt{25 \times 3} = 5\sqrt{3}\text{ A}$$
+
+### Permanent Mental Note
+
+Whenever independent currents of **different frequencies** (such as DC at $f = 0$ and AC at $f > 0$, or two AC waves of different $\omega$) share a wire, their cross-term ($2 I_1 I_2$) always averages to **zero** over a full cycle. Heating powers simply add up:
+
+$$I_{\text{rms}} = \sqrt{I_{\text{dc}}^2 + I_{\text{ac, rms}}^2} = \sqrt{5^2 + \left(\frac{10}{\sqrt{2}}\right)^2} = \sqrt{25 + 50} = 5\sqrt{3}\text{ A}$$
+
+
+---
+
