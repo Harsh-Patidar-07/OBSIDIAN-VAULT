@@ -1,3 +1,30 @@
+### The Exact Standard Power Formula
+
+Average AC power always uses **RMS** values, not peak values:
+
+$$P_{\text{avg}} = V_{\text{rms}} I_{\text{rms}} \cos\phi$$
+
+### Two Classic BITSAT Traps to Watch Out For
+
+- **Trap 1 ($\sin$ vs. $\cos$):**
+    
+    Suppose $V = 100\sin(\omega t)$ and $I = 10\cos(\omega t)$.
+    
+    - **Wrong:** Saying $\phi = 0^\circ$ just because both have $(\omega t)$.
+        
+    - **Right:** Rewrite $I = 10\sin\left(\omega t + \frac{\pi}{2}\right)$. Now $\phi = \left\vert{}\frac{\pi}{2} - 0\right\vert{} = 90^\circ \implies \cos 90^\circ = 0$ (zero power dissipated!).
+        
+- **Trap 2 (Minus sign in front):**
+    
+    Suppose $V = 100\sin(\omega t)$ and $I = -10\sin(\omega t)$.
+    
+    - **Wrong:** Saying $\phi = 0^\circ$.
+        
+    - **Right:** Rewrite $I = 10\sin(\omega t + \pi)$. Now $\phi = \vert{}\pi - 0\vert{} = 180^\circ \implies \cos 180^\circ = -1$.
+
+---
+
+
 # AC : L-R, R-C- L-C circuit master table
 
 Every series AC circuit obeys one rule: **Current ($I$) is the same everywhere**, so measure every voltage relative to $I$:
