@@ -152,3 +152,27 @@ $$u_B = \frac{(E/c)^2}{2\mu_0} = \frac{E^2}{2\mu_0 \left(\frac{1}{\mu_0 \varepsi
 
 ---
 
+# Another one ( permittivity and permeability )
+
+| **Property**         | **Relative Permittivity (εr​, also called K)**                                                                            | **Relative Permeability (μr​)**                                                                                                      |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| **Which field?**     | **Electric field** ($\varepsilon$ literally looks like a curved **E**)                                                    | **Magnetic field** ($\mu$ is **M**u — **M** for magnetic)                                                                            |
+| **Physical meaning** | How much a dielectric medium _weakens_ an electric field compared to vacuum (polarizing its molecules against the field). | How much a magnetic medium _supports or concentrates_ magnetic field lines compared to vacuum (like an iron core inside a solenoid). |
+| **Base formula**     | $\varepsilon = \varepsilon_0 \varepsilon_r$                                                                               | $\mu = \mu_0 \mu_r$                                                                                                                  |
+
+### How Both Control Wave Speed (First Principles)
+
+In vacuum, the speed of an EM wave is set by free space's electric and magnetic constants:
+
+$$c = \frac{1}{\sqrt{\mu_0 \varepsilon_0}}$$
+
+When the wave enters any material medium, replace $\mu_0 \rightarrow \mu_0 \mu_r$ and $\varepsilon_0 \rightarrow \varepsilon_0 \varepsilon_r$:
+
+$$v = \frac{1}{\sqrt{(\mu_0 \mu_r)(\varepsilon_0 \varepsilon_r)}} = \frac{1}{\sqrt{\mu_r \varepsilon_r}} \cdot \frac{1}{\sqrt{\mu_0 \varepsilon_0}} = \frac{c}{\sqrt{\mu_r \varepsilon_r}}$$
+
+_(Note: Refractive index of any medium is just $n = \frac{c}{v} = \sqrt{\mu_r \varepsilon_r}$.)
+
+---
+
+
+
