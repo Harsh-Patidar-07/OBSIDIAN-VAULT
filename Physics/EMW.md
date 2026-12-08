@@ -132,7 +132,7 @@ Whenever you see or write the pair of standard equations for an EM wave, four st
 
 ---
 
-# Ball knowledge 
+# Ball knowledge on Energy !important
 
 - From electrostatics, energy per unit volume stored in an electric field is $u_E = \frac{1}{2}\varepsilon_0 E^2$.
     
@@ -174,5 +174,36 @@ _(Note: Refractive index of any medium is just $n = \frac{c}{v} = \sqrt{\mu_r \v
 
 ---
 
+# Important stuff ( vector relating between E, B, K )
 
+### Check the Direction (Right-Hand Rule)
+
+In any electromagnetic wave, the three mutually perpendicular unit vectors follow the cyclic cross-product order:
+
+$$\hat{E} \times \hat{B} = \hat{K}$$
+
+Imagine a standard coordinate set where $\hat{E} = \hat{i}$, $\hat{B} = \hat{j}$, and $\hat{K} = \hat{k}$ (since $\hat{i} \times \hat{j} = \hat{k}$). Taking the cross product $\hat{K} \times \hat{E}$ gives:
+
+$$\hat{k} \times \hat{i} = \hat{j} = \hat{B}$$
+
+So $\vec{K} \times \vec{E}$ points in the exact direction of $\vec{B}$ (and because $\vec{K} \perp \vec{E}$, its magnitude is $\vert{}\vec{K} \times \vec{E}\vert{} = K E \sin 90^\circ = K E$).
+
+### Step 2: Fix the Magnitude
+
+From the two standard EM wave relations you used earlier:
+
+1. $B = \frac{E}{c}$
+    
+2. $c = \frac{\omega}{K} \implies \frac{1}{c} = \frac{K}{\omega}$
+    
+
+Substitute $\frac{1}{c} = \frac{K}{\omega}$ into $B = \frac{E}{c}$:
+
+$$B = E \left(\frac{K}{\omega}\right) = \frac{1}{\omega}(KE)$$
+
+Combine the magnitude $\frac{1}{\omega}(KE)$ with the direction $\hat{K} \times \hat{E}$:
+
+$$\vec{B} = \frac{1}{\omega}(\vec{K} \times \vec{E})$$
+
+---
 
