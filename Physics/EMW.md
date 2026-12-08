@@ -144,6 +144,11 @@ $$u_B = \frac{(E/c)^2}{2\mu_0} = \frac{E^2}{2\mu_0 \left(\frac{1}{\mu_0 \varepsi
 
 **Key insight:** An EM wave always splits its energy **50–50** between its electric and magnetic fields.
 
+- Therefore, the **total** instantaneous energy density is:
+    
+    $$u_{\text{total}} = u_E + u_B = \frac{1}{2}\varepsilon_0 E^2 + \frac{1}{2}\varepsilon_0 E^2 = \varepsilon_0 E^2$$
+    
+- Taking the time average simply replaces $E^2$ with $E_{\text{rms}}^2$ (watch out for the trap of multiplying by an extra $\frac{1}{2}$—you only use $\frac{1}{2}\varepsilon_0 E_0^2$ when peak $E_0$ is given, because $E_{\text{rms}} = E_0/\sqrt{2}$):
 
 ---
 
