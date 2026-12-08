@@ -132,3 +132,12 @@ Whenever you see or write the pair of standard equations for an EM wave, four st
 
 ---
 
+# Ball knowledge 
+
+- From electrostatics, energy per unit volume stored in an electric field is $u_E = \frac{1}{2}\varepsilon_0 E^2$.
+    
+- From magnetostatics, energy per unit volume stored in a magnetic field is $u_B = \frac{B^2}{2\mu_0}$.
+
+
+---
+
