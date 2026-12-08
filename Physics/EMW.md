@@ -138,6 +138,12 @@ Whenever you see or write the pair of standard equations for an EM wave, four st
     
 - From magnetostatics, energy per unit volume stored in a magnetic field is $u_B = \frac{B^2}{2\mu_0}$.
 
+In an EM wave, $B = \frac{E}{c}$ and $c^2 = \frac{1}{\mu_0 \varepsilon_0}$. Substituting these into $u_B$:
+
+$$u_B = \frac{(E/c)^2}{2\mu_0} = \frac{E^2}{2\mu_0 \left(\frac{1}{\mu_0 \varepsilon_0}\right)} = \frac{1}{2}\varepsilon_0 E^2 = u_E$$
+
+**Key insight:** An EM wave always splits its energy **50–50** between its electric and magnetic fields.
+
 
 ---
 
