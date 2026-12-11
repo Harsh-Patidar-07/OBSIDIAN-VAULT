@@ -1,5 +1,7 @@
 # R.I and its saga 
 
+$$\mu_1 \sin i = \mu_2 \sin r$$
+
 ### The Base Formula (Absolute RI)
 
 Since $n$ tells you _how many times slower_ light gets compared to vacuum:
@@ -63,4 +65,42 @@ where ( m ) is vertical magnification, lol.
 
 ---
 
+- **Frequency ($f$):** Frequency is fixed by the light source (how many wave crests are emitted per second). Crossing from one medium to another cannot create or destroy wave crests, so **frequency never changes**. (This immediately eliminates Option A.)
+    
+- **Speed ($v$):** By definition of refractive index, $n = \frac{c}{v}$, which means the speed of light in any medium is:
+    
+    $$v = \frac{c}{n}$$
+
+### How Wavelength Changes _Inside_ a Medium
+
+When a light wave crosses from vacuum (or air) into a medium of refractive index $n$, its **frequency ($f$)** stays constant because the oscillation rate is locked by the source that emitted the light.
+
+Start with the fundamental wave equation:
+
+$$v = f \lambda$$
+
+In vacuum, speed is $c$ and wavelength is $\lambda_0$:
+
+$$c = f \lambda_0$$
+
+In a medium with refractive index $n$, speed drops to $v = \frac{c}{n}$ and wavelength becomes $\lambda$:
+
+$$\frac{c}{n} = f \lambda$$
+
+Divide the two equations ($f$ cancels out):
+
+$$\lambda = \frac{\lambda_0}{n}$$
+
+- **Intuition:** Think of a line of people marching at a fixed beat ($f$). When they hit thick mud (higher $n$), everyone slows down ($v$ drops). Since they still take steps at the same beat, the spacing between people ($\lambda$) shrinks by the exact same factor $n$.
+    
+- **Between any two media:** Since $n_1 \lambda_1 = n_2 \lambda_2 = \lambda_0$:
+    
+    $$\frac{n_2}{n_1} = \frac{\lambda_1}{\lambda_2}$$
+
+---
+
+### In Prism, minimum deviation means : i = e
+
+
+---
 
