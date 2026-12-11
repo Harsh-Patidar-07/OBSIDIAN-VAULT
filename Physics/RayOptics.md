@@ -104,3 +104,71 @@ $$\lambda = \frac{\lambda_0}{n}$$
 
 ---
 
+# Apparent dpeth deadshot way
+
+Your intuition about **$d + x_1$** is **100% spot on**. When light crosses two boundaries one after another, the image formed by the first boundary becomes the object for the second boundary—so its depth below the top surface really is **$d + x_1$**.
+
+There is just **one subtle catch** in your $x_1$ step: the standard formula $d_{\text{app}} = \frac{d_{\text{actual}}}{\mu}$ always uses the **relative refractive index** between the two media at that boundary:
+
+$$d_{\text{app}} = \frac{d_{\text{actual}}}{\mu_{\text{incident}} / \mu_{\text{refracted}}} = d_{\text{actual}} \left(\frac{\mu_{\text{refracted}}}{\mu_{\text{incident}}}\right)$$
+
+_(Why? From Snell's law, $\mu_{\text{inc}}\sin i = \mu_{\text{ref}}\sin r$. For small angles, $\frac{d_{\text{app}}}{d_{\text{actual}}} = \frac{\tan i}{\tan r} \approx \frac{\sin i}{\sin r} = \frac{\mu_{\text{ref}}}{\mu_{\text{inc}}}$. Using $\frac{d}{\mu_1}$ assumes the observer is in air where $\mu_{\text{ref}} = 1$.)_
+
+### Step-by-Step Using Your Exact Method
+
+#### **1. First Boundary ($\mu_1 \to \mu_2$): Find $x_1$**
+
+An imaginary eye inside medium 2 looks down at the bottom of the tank:
+
+- **Actual depth** below the $\mu_1$-$\mu_2$ interface $= d$
+    
+- **Light goes from** $\mu_{\text{inc}} = \mu_1$ **into** $\mu_{\text{ref}} = \mu_2$
+    
+
+Apply the standard formula with relative refractive index:
+
+$$x_1 = \frac{d}{\mu_1 / \mu_2} = \frac{\mu_2}{\mu_1}d$$
+
+So the first image $I_1$ sits at a depth $\frac{\mu_2}{\mu_1}d$ below the middle boundary.
+
+#### **2. Second Boundary ($\mu_2 \to \text{Air}$): Find Final Depth $x_2$**
+
+Now your real eye in air ($\mu_{\text{ref}} = 1$) looks at that image $I_1$ through the top surface:
+
+- **Object depth** below the top air surface $= \mathbf{d + x_1}$ (your exact guess!)
+    
+- **Light goes from** $\mu_{\text{inc}} = \mu_2$ **into** $\mu_{\text{ref}} = 1$
+    
+
+Apply the exact same formula again:
+
+$$x_2 = \frac{d + x_1}{\mu_2 / 1} = \frac{d + \frac{\mu_2}{\mu_1}d}{\mu_2}$$
+
+Split the fraction into two terms:
+
+$$x_2 = \frac{d}{\mu_2} + \frac{\frac{\mu_2}{\mu_1}d}{\mu_2} = \frac{d}{\mu_2} + \frac{d}{\mu_1} = \left(\frac{1}{\mu_1} + \frac{1}{\mu_2}\right)d$$
+
+
+---
+
+### The "Deadshot" Lens-Cutting Table (For Your Notes)
+
+Assume you start with a symmetrical **equiconvex** lens in air with focal length **$f$**, power **$P$**, and radii $R_1 = +R$, $R_2 = -R$.
+
+|**How You Cut It**|**What Each Piece Becomes**|**Radii (R1​,R2​)**|**New Focal Length (f′)**|**New Power (P′)**|**Image Brightness**|
+|---|---|---|---|---|---|
+|**1. Along the principal axis**<br><br>  <br><br>_(Horizontal slice: top & bottom halves)_|Thinner-aperture bi-convex lens (curves unchanged)|$+R, \; -R$|**$f$** _(Unchanged)_|**$P$** _(Unchanged)_|**Half ($\frac{I}{2}$)**<br><br>  <br><br>_(Aperture area halved)_|
+|**2. Perpendicular to principal axis**<br><br>  <br><br>_(Vertical slice: left & right halves)_|Two **plano-convex** lenses (one side becomes flat)|$+R, \; \infty$|**$2f$** _(Doubles)_|**$\frac{P}{2}$** _(Halves)_|**Same ($I$)**<br><br>  <br><br>_(Aperture area unchanged)_|
+|**3. Both cuts together**<br><br>  <br><br>_(Sliced into 4 quarters)_|Four smaller plano-convex quarters|$+R, \; \infty$|**$2f$** _(Doubles)_|**$\frac{P}{2}$** _(Halves)_|**Half ($\frac{I}{2}$)**<br><br>  <br><br>_(Aperture area halved)_|
+
+#### **One-Line Rule If Radii Are Unequal ($R_1 \neq R_2$):**
+
+Never memorize special cases for unequal radii—just plug into $\frac{1}{f'} = (\mu - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)$:
+
+- **Horizontal cut (along axis):** Keep $R_1$ and $R_2$ exactly as they were.
+    
+- **Vertical cut (perpendicular to axis):** Replace the cut flat face with **$R = \infty$** (so $\frac{1}{\infty} = 0$).
+
+
+---
+
