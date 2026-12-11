@@ -35,3 +35,32 @@ _(Bonus link for wave optics/dispersion: When light enters a new medium, its **f
 
 ---
 
+# Image elongation on mirror axis
+
+### Case 1: A Long Object (e.g., a rod of length $10\text{ cm}$)
+
+**Rule:** Do **not** use any magnification shortcut. Treat the rod as two independent points—its **near end** and its **far end**—and solve the mirror formula twice.
+
+1. Take the near end at position $u_1$ and use $\frac{1}{v_1} + \frac{1}{u_1} = \frac{1}{f}$ to find its image position $v_1$.
+    
+2. Take the far end at position $u_2$ and use $\frac{1}{v_2} + \frac{1}{u_2} = \frac{1}{f}$ to find its image position $v_2$.
+    
+3. Subtract to get the image length:
+$$L_{\text{image}} = \vert{}v_2 - v_1\vert{}$$
+
+### Case 2: A Very Small Object ($du \ll u$)
+
+$$\text{Horizontal Magnification} = \frac{dv}{du} = -m^2$$
+
+
+where ( m ) is vertical magnification, lol.
+
+---
+
+>"Optical density" simply refers to the **refractive index ($n$)** (mass density has nothing to do 
+>with how light bends; it only explains why turpentine floats on water).
+
+
+---
+
+
