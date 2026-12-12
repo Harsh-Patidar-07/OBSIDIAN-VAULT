@@ -169,6 +169,31 @@ Never memorize special cases for unequal radii—just plug into $\frac{1}{f'} = 
     
 - **Vertical cut (perpendicular to axis):** Replace the cut flat face with **$R = \infty$** (so $\frac{1}{\infty} = 0$).
 
+**Thin lenses in contact:**
+
+$$\frac{1}{f_{\text{eq}}} = \frac{1}{f_1} + \frac{1}{f_2} + \cdots$$
+
+---
+
+### General Rule for Any Question Like This
+
+When a lens is split into parallel strips, sectors, or rings made of different materials (all sharing the same surface curvatures $R_1, R_2$):
+
+$$\text{Number of images formed} = \text{Number of distinct refractive indices } (\mu)$$
+
+
+
+---
+
+### What "Aperture" and "Intensity" Actually Mean
+
+Forget fancy definitions—think of a lens like a **circular window** catching rain (light rays) and funneling all of it onto a screen to paint an image:
+
+- **Aperture (diameter $d$):** Literally just the diameter of the circular glass window that lets light pass through.
+    
+- **Image Intensity ($I$):** How bright the image is—i.e., how much light power (energy per second) lands per unit area of the image:
+    
+    $$I_{\text{image}} = \frac{\text{Total light power reaching the image}}{\text{Area of the image}}$$
 
 ---
 
