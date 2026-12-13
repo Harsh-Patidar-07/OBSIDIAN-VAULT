@@ -292,6 +292,10 @@ Keep tracing the ray boundary-by-boundary—just remember that **each boundary c
     
 - $L$ is the **physical distance between the objective and eyepiece**; $L_{\text{opt}} = v_o - f_o$ is the **optical tube length** (distance between $F_o'$ and $F_e$).
 
+>**Rule of thumb for every telescope and compound microscope PYQ:** Unless the question explicitly writes a negative sign (e.g., _"magnification is $-2$"_), treat the given number as $\vert{}m\vert{}$ and drop the minus sign when solving for $f_o$ and $f_e$.
+
 
 ---
+
+
 
