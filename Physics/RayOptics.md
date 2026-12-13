@@ -275,3 +275,23 @@ Keep tracing the ray boundary-by-boundary—just remember that **each boundary c
 
 ---
 
+# Ultimate table for Microscope and Telescope
+
+| **Instrument**             | **Final Image Position**        | **Angular Magnification (m)**                                                                                              | **Distance Between Lenses (L) / Object Position** |
+| -------------------------- | ------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- |
+| **Simple Microscope**      | **At $D$** _(Max strain)_       | $m = +\left(1 + \dfrac{D}{f}\right)$                                                                                       | $u = \dfrac{fD}{f + D}$                           |
+| **Simple Microscope**      | **At $\infty$** _(Relaxed eye)_ | $m = +\dfrac{D}{f}$                                                                                                        | $u = f$                                           |
+| **Compound Microscope**    | **At $D$** _(Max strain)_       | $m = -\dfrac{v_o}{u_o}\left(1 + \dfrac{D}{f_e}\right) \approx -\dfrac{L_{\text{opt}}}{f_o}\left(1 + \dfrac{D}{f_e}\right)$ | $L = v_o + u_e = v_o + \dfrac{f_e D}{f_e + D}$    |
+| **Compound Microscope**    | **At $\infty$** _(Relaxed eye)_ | $m = -\dfrac{v_o}{u_o}\left(\dfrac{D}{f_e}\right) \approx -\dfrac{L_{\text{opt}}}{f_o}\left(\dfrac{D}{f_e}\right)$         | $L = v_o + f_e$                                   |
+| **Astronomical Telescope** | **At $D$** _(Max strain)_       | $m = -\dfrac{f_o}{f_e}\left(1 + \dfrac{f_e}{D}\right) = -\dfrac{f_o}{u_e}$                                                 | $L = f_o + u_e = f_o + \dfrac{f_e D}{f_e + D}$    |
+| **Astronomical Telescope** | **At $\infty$** _(Relaxed eye)_ | $m = -\dfrac{f_o}{f_e}$                                                                                                    | $L = f_o + f_e$                                   |
+
+**Notes for plugging values:**
+
+- Plug **positive magnitudes** for all symbols ($u_o, v_o, u_e, f_o, f_e, D = 25\text{ cm}$); the signs in the table already account for **erect ($+$)** vs. **inverted ($-$)** final images.
+    
+- $L$ is the **physical distance between the objective and eyepiece**; $L_{\text{opt}} = v_o - f_o$ is the **optical tube length** (distance between $F_o'$ and $F_e$).
+
+
+---
+
