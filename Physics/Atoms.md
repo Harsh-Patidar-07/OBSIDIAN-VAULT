@@ -34,3 +34,4 @@ And if a question asks for **frequency (****$\nu$****)** instead of wavelength, 
 
 ---
 
+![[Pasted image 20261219230844.png]]
