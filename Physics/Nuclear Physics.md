@@ -166,3 +166,28 @@ Drop any Nuclear Physics question you want to practice and we'll walk through it
 
 ---
 
+All three—**becquerel**, **curie**, and **rutherford**—are just different units for measuring the exact same thing: **activity**, meaning **how many atoms explode (decay) per second**.
+
+Just like distance can be measured in meters, miles, or kilometers, radioactivity has three different units named after three scientists:
+
+- **1 Becquerel (Bq):** The modern standard (SI) unit. It is literally as simple as it gets:
+    
+    $$1\text{ Bq} = 1\text{ decay per second}$$
+    
+    If you hear 10 clicks per second on a Geiger counter (assuming it catches every decay), that's $10\text{ Bq}$.
+    
+- **1 Curie (Ci):** The old historical unit, defined before people just used "decays per second." Scientists took **1 gram of radium-226** and measured how fast it decayed—it came out to about **$3.7 \times 10^{10}$** **decays per second**. They named that huge number $1\text{ curie}$.
+    
+    $$1\text{ Ci} = 3.7 \times 10^{10}\text{ decays per second (Bq)}$$
+    
+    So **1 microcurie (****$\mu\text{Ci}$****)** is just one-millionth ($10^{-6}$) of that: $3.7 \times 10^4$ decays per second ($37,000\text{ Bq}$).
+    
+- **1 Rutherford (Rd):** Another older unit proposed to replace the messy $3.7 \times 10^{10}$ number with a clean round million.
+    
+    $$1\text{ Rd} = 10^6\text{ decays per second (Bq)}$$
+    
+    It never really caught on outside of textbooks and exam questions, which is why you mostly see it in MCQs like this one.
+
+
+---
+
