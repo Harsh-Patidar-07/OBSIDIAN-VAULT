@@ -29,3 +29,13 @@ $$\rho = \frac{m}{ne^2\tau} \quad \text{and} \quad R = \rho\frac{L}{A}$$
 
 ---
 
+![[Pasted image 20261222223032.png]]
+
+
+---
+
+![[Pasted image 20261222223216.png]]
+
+
+---
+

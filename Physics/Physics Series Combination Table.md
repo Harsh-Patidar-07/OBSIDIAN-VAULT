@@ -15,3 +15,8 @@
 
 ---
 
+# Current flows from ( + ) to ( - ) for numericals and questions
+
+
+---
+
