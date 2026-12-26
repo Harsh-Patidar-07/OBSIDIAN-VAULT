@@ -69,6 +69,23 @@ Always do **Step 1 (continuity)** before differentiating. For example, if you ha
     
 - **But** at $x = 1$, the left side is at height $1$ and the right side is at height $12$. There's a huge vertical jump, so it is **not differentiable**—matching slopes only counts if the two pieces actually touch first.
 
+### The Exact Procedure to Check Differentiability at $x = a$
+
+1. **Check continuity first.** If $\lim_{x \to a^-} f(x)$, $\lim_{x \to a^+} f(x)$, and $f(a)$ don't all equal the same finite number, stop immediately. A broken graph can't have a slope there, so it is **not differentiable**.
+    
+2. **Calculate the slope from the left (LHD) and the right (RHD).** Use the standard rise-over-run formula $\frac{y_2 - y_1}{x_2 - x_1}$ between the point $(a, f(a))$ and a nearby point $(x, f(x))$:
+    
+    $$\text{LHD} = \lim_{x \to a^-} \frac{f(x) - f(a)}{x - a}, \qquad \text{RHD} = \lim_{x \to a^+} \frac{f(x) - f(a)}{x - a}$$
+3. **Check all 3 pass conditions.** For $f(x)$ to be **differentiable at** **$x = a$**, the LHD and RHD must be:
+    
+    - **Defined** (each settles on one single value—no endless oscillation)
+        
+    - **Finite** (no $+\infty$ or $-\infty$)
+        
+    - **Equal** ($\text{LHD} = \text{RHD}$)
+    
+    If _any_ of those three fail, the function is **not differentiable** at $x = a$
+
 
 
 ---
