@@ -51,6 +51,15 @@ The change in vapour pressure determines the depression or elevation in melting 
 > **Vapour pressure** *inversely proportional to* **Boiling Point** & *directly proportional to* **Freezing Point** 
 > $$V.P \propto \frac{1}{B.P} \propto F.P$$
 
+### Same thing as above but in a question
+
+> Which characterises the weak intermolecular forces of attraction in a liquid?
+
+**Reasoning:** If molecules barely hold onto each other (weak IMF):
+
+- They escape into the vapour phase very easily $\rightarrow$ **High vapour pressure**.
+    
+- Because they escape easily, you don't need much heat energy to break them apart $\rightarrow$ **Low heat of vaporization**, **low boiling point**, and **low critical temperature**.
 ---
 
 >Order of reactivity towards nucleophilic substitution reaction ( *SN1* ) is **alkyl halide > vinyl halide > halobenzene**.
@@ -58,3 +67,9 @@ The change in vapour pressure determines the depression or elevation in melting 
 
 ---
 
+For a solution to boil under normal atmospheric pressure ($1\text{ atm}$), its total vapour pressure must match the outside air pressure:
+
+$$P_{\text{total}} = 1\text{ atm} = 760\text{ mm of Hg}$$
+
+
+---
