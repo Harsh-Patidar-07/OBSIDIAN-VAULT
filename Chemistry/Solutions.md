@@ -45,6 +45,11 @@ The change in vapour pressure determines the depression or elevation in melting 
 ### Dimerize : n = 2 ( Association of 2 parts )
 ### Trimerize : n = 3 ( Association of 3 parts )
 
+**Decimolar** literally means **one-tenth of a molar** (_deci-_ = $10^{-1}$):
+
+$$C = 0.1\text{ M} = 0.1\text{ mol/L}$$
+
+_(Similarly: centimolar_ _$= 0.01\text{ M}$__, millimolar_ _$= 0.001\text{ M}$__.)_
 
 ---
 
