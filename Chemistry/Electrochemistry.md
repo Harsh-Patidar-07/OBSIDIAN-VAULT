@@ -108,4 +108,29 @@ $$\text{Halides } (I^- > Br^- > Cl^-) > \text{Water } (H_2O) > \text{Oxygenated 
 
 ---
 
-6. 
+6. ### **Which is  | not true | for a standard hydrogen electrode (SHE)?**
+
+- **First principle:** By definition, an electrode potential is "standard" when all aqueous species are at **1 M** concentration (unit activity) and gases are at **1 atm** (modern IUPAC uses 1 bar, which is nearly identical).
+    
+- **The trap:** Look right back at Q3—the SHE is assigned $E^\circ = 0\text{ V}$ at **all temperatures**, not _exclusively_ $25^\circ\text{C}$. While $25^\circ\text{C}$ ($298\text{ K}$) is the most common temperature used in textbook tables, the temperature does **not** have to be $25^\circ\text{C}$ for an electrode to be a valid SHE.
+    
+- **Answer:** **(B) Temperature must be** **$25^\circ\text{C}$**
+
+
+---
+
+## Wtf, I didn't even knew this
+
+No, it isn't `original | final || original | final`—that's a very common trap caused by how metal electrodes are normally written.
+
+In a simple metal cell like $\text{Zn} \mid \text{Zn}^{2+} \parallel \text{Cu}^{2+} \mid \text{Cu}$, it _happens_ to match `original | final || original | final`, which makes it look like a rule.
+
+The **actual** rule for cell notation is based on **physical geometry**, not reaction direction:
+
+>$$\text{Electrode (outer)} \mid \text{Solution (inner)} \parallel \text{Solution (inner)} \mid \text{Electrode (outer)}$$
+
+then, **left side is anode** and **right side is cathode**
+
+---
+
+
