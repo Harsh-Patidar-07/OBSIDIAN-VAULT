@@ -9,3 +9,4 @@ $$f(x + \Delta x) \approx f(x) + f'(x)\,\Delta x$$
 
 ---
 
+![[Pasted image 20270101213950.png]]
