@@ -141,3 +141,9 @@ $$0 = E^\circ_{\text{cell}} - \frac{0.059}{n}\log K_{\text{eq}} \implies E^\circ
 
 ---
 
+> Standard EMF = E naught
+> 
+> EMF = Emf 
+
+---
+
