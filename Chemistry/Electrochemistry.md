@@ -134,3 +134,10 @@ then, **left side is anode** and **right side is cathode**
 ---
 
 
+At equilibrium, the battery is "dead"—so $E_{\text{cell}} = 0$ and $Q = K_{\text{eq}}$. Plugging that into the Nernst equation at $25^\circ\text{C}$ gives:
+
+$$0 = E^\circ_{\text{cell}} - \frac{0.059}{n}\log K_{\text{eq}} \implies E^\circ_{\text{cell}} = \frac{0.059}{n}\log K_{\text{eq}}$$
+
+
+---
+
